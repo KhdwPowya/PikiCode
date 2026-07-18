@@ -1,0 +1,22 @@
+[project]
+name = "pikicode"
+version = "1.0.0"
+description = "PikiCode — a personal AI coding agent for your terminal (works with any OpenAI-compatible model: Groq, MiMo, and more)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "openai>=1.40.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+pikicode = "pikicode.__main__:main"
+piki = "pikicode.__main__:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pikicode*"]
